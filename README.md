@@ -2,7 +2,7 @@
 
 **Nama:** Restu Aji Prasetyo  
 **NIM:** 312510034  
-**Kelas:** I253A  
+**Kelas:** I253C 
 **Mata Kuliah:** Pemrograman Web  
 
 ---
@@ -66,14 +66,14 @@ VALUES ('Elektronik', 'HP Samsung Android', 'hp_samsung.jpg', 2000000, 2400000, 
 ('Elektronik', 'HP OPPO Android', 'hp_oppo.jpg', 1800000, 2300000, 5);
 ```
 
-![Isi Awal Database](media/isi_awal_database.jpg)
+![Isi Awal Database](media/isi_awal_database.png)
 
 ---
 
 ### 6. Verifikasi Isi Tabel `data_barang`
 Buka tab **Jelajahi** pada tabel `data_barang` untuk memastikan data awal sudah tersimpan ke database.
 
-![Struktur dan Isi Database](media/struktur_database.jpg)
+![Struktur dan Isi Database](media/struktur_database.png)
 
 ---
 
@@ -420,4 +420,4 @@ Setelah dikonfirmasi, baris data yang dipilih terhapus dan daftar barang pada `i
 ### 15. Verifikasi Akhir di phpMyAdmin
 Cek kembali tabel `data_barang` di phpMyAdmin untuk memastikan struktur dan data di database sesuai dengan kondisi terkini.
 
-![Struktur Database Akhir](media/struktur_database_2.jpg)
+![Struktur Database Akhir](media/struktur_database.png)
