@@ -187,7 +187,7 @@ $result = mysqli_query($conn, $sql);
 </html>
 ```
 
-![Tampilan Direktori Proyek](media/tampilan_awal_2.png)
+![Tampilan Direktori Proyek](media/index_php.png)
 
 ---
 
@@ -275,7 +275,7 @@ if (isset($_POST['submit'])) {
 ```
 
 ![Form Tambah Barang](media/tambah_barang.png)
-
+![Hasil Tambah Barang](media/setelah_ditambah_barang.png)
 ---
 
 ### 13. Mengubah Data Barang (`ubah.php`)
